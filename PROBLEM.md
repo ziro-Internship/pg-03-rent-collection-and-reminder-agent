@@ -1,57 +1,87 @@
-# Problem & Users
+# Problem & Users – PG-03 Rent Collection & Reminder Agent
 
-## 1. Problem Overview
+## 1. Who uses this agent
 
-Rent collection is a recurring operational task for landlords and property managers. Every month, they need to identify tenants who owe rent, check payment records, follow up on overdue payments, and keep tenants informed about due dates and outstanding balances.
+The primary users of this agent are **PG owners, hostel owners, and property managers** who manage monthly rent collection from multiple tenants.
 
-When these activities are handled manually through spreadsheets, phone calls, and messaging apps, the process becomes time-consuming and inconsistent.
+### Target users
+- Small and medium-sized PG and hostel owners.
+- Property managers responsible for tenant payments.
+- Owners managing approximately 20–200 tenants (initial target segment).
+- Managers who handle rent tracking and payment follow-ups themselves or with a small team.
 
-The Rent Collection & Reminder Agent aims to simplify this process by organizing rent information, answering collection-related questions, calculating overdue amounts using a configured fee policy, and preparing reminders for review.
+### Current technology usage
 
-## 2. Target Users
+Most target users may rely on a combination of:
+- Excel or Google Sheets for maintaining tenant and rent records.
+- WhatsApp or phone calls for rent reminders.
+- UPI applications and bank statements for payment verification.
+- Manual calculations or spreadsheets for late fees.
 
-### Primary Users
+The agent is intended to make rent management easier without requiring users to understand complex technical systems.
 
-- **Landlords / Property Owners:** Need to monitor rent collection across their properties.
-- **Property Managers:** Manage multiple properties, track tenant payments, and follow up on overdue rent.
+## 2. Their pain today
 
-### Secondary Users
+PG and hostel owners face repetitive administrative work during every monthly rent collection cycle.
 
-- **Tenants:** Need clear information about rent amounts, due dates, payment status, and outstanding balances.
-- **Collection Staff:** Assist with payment-record checks and tenant follow-ups.
+### Major problems
 
-## 3. User Pain Points
+1. **Manual rent tracking:** Owners manually check tenant records to identify who has paid and who still has pending rent.
 
-1. **Scattered Records:** Tenant, property, rent, and payment details may be stored in different spreadsheets or documents.
-2. **Manual Status Checking:** Managers spend time checking records to identify paid, pending, and overdue rent.
-3. **Late Follow-ups:** Manually remembering due dates and contacting tenants can lead to missed reminders.
-4. **Unclear Outstanding Amounts:** Calculating overdue days, late fees, and total amounts manually can cause errors.
-5. **Limited Collection Visibility:** Managers may struggle to quickly understand total rent due, collected rent, and outstanding payments.
+2. **Repeated follow-ups:** Owners spend considerable time calling or messaging tenants individually about overdue payments.
 
-## 4. User Stories
+3. **UPI payment verification:** Owners manually compare UPI transaction references and payment screenshots with tenant records.
 
-1. As a property manager, I want to look up a tenant by name, tenant ID, or contact detail so that I can quickly find their rental information.
+4. **Late fee calculations:** Owners calculate overdue charges manually, which can result in inconsistent calculations and mistakes.
 
-2. As a property manager, I want to view rent status for a selected billing month so that I can identify paid, pending, and overdue rent records.
+5. **Poor payment visibility:** Maintaining records across spreadsheets, messaging applications, and payment applications makes it difficult to get an accurate view of outstanding rent.
 
-3. As a landlord, I want to see a collection summary for my properties so that I can understand how much rent has been collected and how much remains outstanding.
+### Business impact
 
-4. As a property manager, I want the agent to calculate overdue days and late fees using a configured fee rate and grace period so that outstanding amounts are calculated consistently.
+- Time wasted on repetitive administrative activities.
+- Delayed identification of unpaid rent.
+- Missed or duplicate payment reminders.
+- Incorrect payment records and late fee calculations.
+- Difficulty managing a growing number of tenants.
 
-5. As a property manager, I want the agent to prepare personalized rent reminders so that I can review them before sending them to tenants.
+The goal is to reduce manual work, improve payment tracking, and make rent collection more organized.
 
-## 5. Expected Outcome
+## 3. User stories
 
-The agent should reduce repetitive rent-collection work by making tenant and rent information easier to retrieve, providing consistent calculations, and preparing reminders for human review.
+1. **View pending rent**
 
-The agent must not claim that a tenant has paid unless verified payment records confirm it. It must distinguish between a reminder draft and a message that has actually been sent.
+   As a PG owner, I want to view all tenants with pending or overdue rent so that I can quickly identify outstanding payments.
 
-## 6. Initial Project Scope
+2. **Send rent reminders**
 
-- Tenant information lookup.
-- Monthly rent-status tracking.
-- Overdue rent identification.
-- Late-fee calculation using an explicitly configured policy.
-- Rent reminder generation.
-- Human approval before sending external reminders.
-- No real payment processing unless a trusted payment integration is added later.
+   As a PG owner, I want the agent to prepare rent due reminders for tenants so that I can reduce manual follow-ups. I want to approve reminder batches before they are sent.
+
+3. **Calculate late fees**
+
+   As a PG owner, I want the agent to calculate late fees based on configured rent rules and due dates so that charges are calculated consistently.
+
+4. **Generate payment links**
+
+   As a PG owner, I want the agent to generate payment links for tenants with pending rent so that tenants can conveniently complete their payments.
+
+5. **Reconcile UPI payments**
+
+   As a PG owner, I want the agent to match UPI payment information with tenant rent records so that I can maintain accurate payment records and identify unmatched transactions.
+
+## 4. What success looks like
+
+The agent's success will be evaluated using measurable operational targets.
+
+| Metric | Proposed target |
+|---|---|
+| Manual rent tracking time | Reduce by 50% compared with the initial baseline |
+| Reminder approval | 100% of reminder batches approved before sending |
+| Payment reconciliation | At least 95% of eligible, clearly identifiable transactions automatically matched |
+| Late fee calculations | 100% correct against configured rules in test cases |
+| Tenant payment records | No duplicate payment entries during evaluation |
+
+### Expected outcome
+
+The Rent Collection & Reminder Agent should help PG and hostel owners reduce repetitive administrative work, improve payment visibility, minimize manual errors, and manage rent collection more efficiently.
+
+These targets will be validated through testing and evaluation using synthetic tenant and payment data.
