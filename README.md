@@ -1,61 +1,97 @@
-# <Agent ID> · <Agent name>
 
-> One line: what this agent does and who it helps.
+# PG-03 · Rent Collection & Reminder Agent
 
-Built in the **Ziro.digital 20-Day Agent Internship**.
+An AI-powered agent designed to help PG and hostel owners automate rent collection, payment reminders, late fee calculations, and UPI payment reconciliation.
+
+Built as part of the **Ziro.digital 20-Day Agent Internship**.
 
 ## Who uses it
-<Who the users are and the problem they face today. Full detail in PROBLEM.md.>
+
+PG and hostel owners or managers who handle tenant rent collection and payment tracking.
 
 ## What it does
-- <Thing 1>
-- <Thing 2>
-- <Thing 3>
+
+- Identifies pending and overdue rent payments.
+- Prepares rent due reminders.
+- Generates payment links.
+- Calculates late fees based on configured rules.
+- Reconciles UPI payments with tenant records.
+- Supports human approval before important actions.
 
 ## How it works
-<Short explanation + the graph diagram from DESIGN.md.>
 
-```
-START -> agent -> (tool call?) -> approval -> tools -> agent -> END
+The agent receives a request, understands the owner's intent, and selects the appropriate tools.
+
+Read-only operations can execute directly. Actions such as sending reminder batches require human approval before execution.
+
+```text
+START
+  |
+AGENT
+  |
+TOOL SELECTION
+  |
+APPROVAL REQUIRED?
+  |
+HUMAN REVIEW
+  |
+EXECUTE APPROVED ACTION
+  |
+AGENT RESPONSE
+  |
+END
 ```
 
 ## Run it
+
 ```bash
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+python -m venv .venv
+
+# Windows Git Bash
+source .venv/Scripts/activate
+
 pip install -r requirements.txt
-cp .env.example .env            # add your model + key (optional: works offline without)
+
 python scripts/generate_data.py --rows 200
-python -m app.graph             # chat in the terminal
-uvicorn app.api:app --reload    # or run the API on http://localhost:8000
+python -m app.graph
+```
+
+For the API:
+
+```bash
+uvicorn app.api:app --reload
 ```
 
 ## Tests and evals
+
 ```bash
 pytest -q
-python evals/run_evals.py       # writes evals/report.md
+python evals/run_evals.py
 ```
 
 ## Deploy
+
 ```bash
 docker compose up --build
 ```
-Live demo: <link> · Demo video: <link>
 
 ## Repo map
-| Path | What | Day |
-|---|---|---|
-| `PROBLEM.md` | Users, pain, user stories | 2 |
-| `DATA_SCHEMA.md` | Tables, fields, sample rows | 3 |
-| `scripts/generate_data.py`, `data/`, `DATA_CARD.md` | Synthetic data | 4 |
-| `DESIGN.md` | Graph diagram, state, tools, approvals | 5 |
-| `app/tools/` + `tests/` | Tools with tests | 6-7 |
-| `app/prompts/`, `app/llm.py` | Prompts and model | 8 |
-| `app/graph.py`, `app/state.py` | The agent graph | 9-11 |
-| `app/api.py` | Channel / API | 12 |
-| `EVALS.md`, `evals/` | Test conversations and pass rate | 14-15 |
-| `Dockerfile`, `docker-compose.yml` | Deploy | 16 |
-| `ADOPTION.md`, `config/client.yaml` | Adoption kit | 17 |
+
+| Path | Purpose |
+|---|---|
+| PROBLEM.md | Business problem and user stories |
+| DATA_SCHEMA.md | Data structure |
+| DESIGN.md | Agent architecture |
+| app/ | Agent implementation |
+| app/tools/ | Agent tools |
+| tests/ | Unit tests |
+| evals/ | Agent evaluation |
+| scripts/ | Utility scripts |
+| config/ | Configuration |
 
 ## Rules
-- Never commit `.env`, API keys or real people's data.
-- Risky actions (messages, payments) wait for a human "yes".
+
+- Never commit API keys or `.env` files.
+- Never expose real tenant information.
+- Require human approval before sending reminder batches.
+- Never fabricate payment or tenant records.
