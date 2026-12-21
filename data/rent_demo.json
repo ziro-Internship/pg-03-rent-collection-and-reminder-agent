@@ -1,0 +1,2687 @@
+{
+  "metadata": {
+    "dataset_name": "PG-03 Synthetic Rent Collection Dataset",
+    "generated_on": "2026-12-21",
+    "currency": "INR",
+    "synthetic_only": true,
+    "faker_locale": "en_IN"
+  },
+  "properties": [
+    {
+      "property_id": "PG001",
+      "property_name": "Bobal & Sons PG",
+      "address": "78/133, Kukatpally Main Road",
+      "area": "Kukatpally",
+      "city": "Hyderabad",
+      "room_capacity": 36
+    },
+    {
+      "property_id": "PG002",
+      "property_name": "Bhagat Traders PG",
+      "address": "488, Madhapur Main Road",
+      "area": "Madhapur",
+      "city": "Hyderabad",
+      "room_capacity": 24
+    },
+    {
+      "property_id": "PG003",
+      "property_name": "Chhabra Steels Pvt. Ltd. PG",
+      "address": "60/68, Miyapur Main Road",
+      "area": "Miyapur",
+      "city": "Hyderabad",
+      "room_capacity": 24
+    },
+    {
+      "property_id": "PG004",
+      "property_name": "Grover Pharmaceuticals Pvt. Ltd. PG",
+      "address": "629, Gachibowli Main Road",
+      "area": "Gachibowli",
+      "city": "Guntur",
+      "room_capacity": 40
+    },
+    {
+      "property_id": "PG005",
+      "property_name": "Viswanathan Logistics PG",
+      "address": "28/393, Ameerpet Main Road",
+      "area": "Ameerpet",
+      "city": "Guntur",
+      "room_capacity": 20
+    },
+    {
+      "property_id": "PG006",
+      "property_name": "Banik Private Limited PG",
+      "address": "21/352, Miyapur Main Road",
+      "area": "Miyapur",
+      "city": "Guntur",
+      "room_capacity": 36
+    }
+  ],
+  "tenants": [
+    {
+      "tenant_id": "TEN0001",
+      "name": "Maanas Chauhan",
+      "phone": "+91-9771785436",
+      "email": "tenant0001@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG001",
+      "room_number": "B-361",
+      "communication_context": "Fictional tenant profile in Kukatpally, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0002",
+      "name": "Widisha Sarna",
+      "phone": "+91-9138233128",
+      "email": "tenant0002@example.test",
+      "city": "Guntur",
+      "property_id": "PG005",
+      "room_number": "B-438",
+      "communication_context": "Fictional tenant profile in Ameerpet, Guntur."
+    },
+    {
+      "tenant_id": "TEN0003",
+      "name": "Kavya Malhotra",
+      "phone": "+91-9382378209",
+      "email": "tenant0003@example.test",
+      "city": "Guntur",
+      "property_id": "PG006",
+      "room_number": "B-242",
+      "communication_context": "Fictional tenant profile in Miyapur, Guntur."
+    },
+    {
+      "tenant_id": "TEN0004",
+      "name": "Peter Mukherjee",
+      "phone": "+91-9556350434",
+      "email": "tenant0004@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG002",
+      "room_number": "B-384",
+      "communication_context": "Fictional tenant profile in Madhapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0005",
+      "name": "Omya Subramaniam",
+      "phone": "+91-9318763654",
+      "email": "tenant0005@example.test",
+      "city": "Guntur",
+      "property_id": "PG006",
+      "room_number": "C-322",
+      "communication_context": "Fictional tenant profile in Miyapur, Guntur."
+    },
+    {
+      "tenant_id": "TEN0006",
+      "name": "Oscar Sandal",
+      "phone": "+91-9433803542",
+      "email": "tenant0006@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG002",
+      "room_number": "C-289",
+      "communication_context": "Fictional tenant profile in Madhapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0007",
+      "name": "Girindra Bawa",
+      "phone": "+91-9304836270",
+      "email": "tenant0007@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG002",
+      "room_number": "A-144",
+      "communication_context": "Fictional tenant profile in Madhapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0008",
+      "name": "Nitara Maharaj",
+      "phone": "+91-9324037141",
+      "email": "tenant0008@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG003",
+      "room_number": "A-293",
+      "communication_context": "Fictional tenant profile in Miyapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0009",
+      "name": "Dev Sem",
+      "phone": "+91-9323352018",
+      "email": "tenant0009@example.test",
+      "city": "Guntur",
+      "property_id": "PG005",
+      "room_number": "B-361",
+      "communication_context": "Fictional tenant profile in Ameerpet, Guntur."
+    },
+    {
+      "tenant_id": "TEN0010",
+      "name": "Rachita Devi",
+      "phone": "+91-9847190296",
+      "email": "tenant0010@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG001",
+      "room_number": "A-471",
+      "communication_context": "Fictional tenant profile in Kukatpally, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0011",
+      "name": "Balhaar Kurian",
+      "phone": "+91-9687260721",
+      "email": "tenant0011@example.test",
+      "city": "Guntur",
+      "property_id": "PG004",
+      "room_number": "B-169",
+      "communication_context": "Fictional tenant profile in Gachibowli, Guntur."
+    },
+    {
+      "tenant_id": "TEN0012",
+      "name": "Udant Bhagat",
+      "phone": "+91-9122786659",
+      "email": "tenant0012@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG003",
+      "room_number": "C-276",
+      "communication_context": "Fictional tenant profile in Miyapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0013",
+      "name": "Wriddhish Mukhopadhyay",
+      "phone": "+91-9593156335",
+      "email": "tenant0013@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG002",
+      "room_number": "B-273",
+      "communication_context": "Fictional tenant profile in Madhapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0014",
+      "name": "Anika Choudhry",
+      "phone": "+91-9284298859",
+      "email": "tenant0014@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG001",
+      "room_number": "B-324",
+      "communication_context": "Fictional tenant profile in Kukatpally, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0015",
+      "name": "Abdul Viswanathan",
+      "phone": "+91-9501019600",
+      "email": "tenant0015@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG003",
+      "room_number": "B-368",
+      "communication_context": "Fictional tenant profile in Miyapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0016",
+      "name": "Jason Kumer",
+      "phone": "+91-9788758384",
+      "email": "tenant0016@example.test",
+      "city": "Guntur",
+      "property_id": "PG005",
+      "room_number": "A-420",
+      "communication_context": "Fictional tenant profile in Ameerpet, Guntur."
+    },
+    {
+      "tenant_id": "TEN0017",
+      "name": "Nathan Halder",
+      "phone": "+91-9633340707",
+      "email": "tenant0017@example.test",
+      "city": "Guntur",
+      "property_id": "PG006",
+      "room_number": "B-286",
+      "communication_context": "Fictional tenant profile in Miyapur, Guntur."
+    },
+    {
+      "tenant_id": "TEN0018",
+      "name": "Frado Sampath",
+      "phone": "+91-9446585449",
+      "email": "tenant0018@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG001",
+      "room_number": "B-128",
+      "communication_context": "Fictional tenant profile in Kukatpally, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0019",
+      "name": "Guneet Bhatt",
+      "phone": "+91-9455216062",
+      "email": "tenant0019@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG002",
+      "room_number": "B-389",
+      "communication_context": "Fictional tenant profile in Madhapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0020",
+      "name": "Irya Kala",
+      "phone": "+91-9989300635",
+      "email": "tenant0020@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG002",
+      "room_number": "B-389",
+      "communication_context": "Fictional tenant profile in Madhapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0021",
+      "name": "Jonathan Guha",
+      "phone": "+91-9884560027",
+      "email": "tenant0021@example.test",
+      "city": "Guntur",
+      "property_id": "PG006",
+      "room_number": "C-313",
+      "communication_context": "Fictional tenant profile in Miyapur, Guntur."
+    },
+    {
+      "tenant_id": "TEN0022",
+      "name": "Sathvik Hegde",
+      "phone": "+91-9961415307",
+      "email": "tenant0022@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG002",
+      "room_number": "A-402",
+      "communication_context": "Fictional tenant profile in Madhapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0023",
+      "name": "Rajata Thakkar",
+      "phone": "+91-9846260089",
+      "email": "tenant0023@example.test",
+      "city": "Guntur",
+      "property_id": "PG005",
+      "room_number": "C-511",
+      "communication_context": "Fictional tenant profile in Ameerpet, Guntur."
+    },
+    {
+      "tenant_id": "TEN0024",
+      "name": "Aadi Khatri",
+      "phone": "+91-9231420347",
+      "email": "tenant0024@example.test",
+      "city": "Guntur",
+      "property_id": "PG006",
+      "room_number": "C-222",
+      "communication_context": "Fictional tenant profile in Miyapur, Guntur."
+    },
+    {
+      "tenant_id": "TEN0025",
+      "name": "Lekha Trivedi",
+      "phone": "+91-9836874079",
+      "email": "tenant0025@example.test",
+      "city": "Guntur",
+      "property_id": "PG006",
+      "room_number": "C-397",
+      "communication_context": "Fictional tenant profile in Miyapur, Guntur."
+    },
+    {
+      "tenant_id": "TEN0026",
+      "name": "Jeevika Mammen",
+      "phone": "+91-9990535777",
+      "email": "tenant0026@example.test",
+      "city": "Guntur",
+      "property_id": "PG006",
+      "room_number": "C-202",
+      "communication_context": "Fictional tenant profile in Miyapur, Guntur."
+    },
+    {
+      "tenant_id": "TEN0027",
+      "name": "Caleb Master",
+      "phone": "+91-9471368064",
+      "email": "tenant0027@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG002",
+      "room_number": "B-203",
+      "communication_context": "Fictional tenant profile in Madhapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0028",
+      "name": "Kiaan Butala",
+      "phone": "+91-9410366712",
+      "email": "tenant0028@example.test",
+      "city": "Guntur",
+      "property_id": "PG005",
+      "room_number": "C-430",
+      "communication_context": "Fictional tenant profile in Ameerpet, Guntur."
+    },
+    {
+      "tenant_id": "TEN0029",
+      "name": "Chatresh Dash",
+      "phone": "+91-9346842814",
+      "email": "tenant0029@example.test",
+      "city": "Guntur",
+      "property_id": "PG006",
+      "room_number": "B-502",
+      "communication_context": "Fictional tenant profile in Miyapur, Guntur."
+    },
+    {
+      "tenant_id": "TEN0030",
+      "name": "Benjamin Shukla",
+      "phone": "+91-9443115972",
+      "email": "tenant0030@example.test",
+      "city": "Guntur",
+      "property_id": "PG006",
+      "room_number": "C-179",
+      "communication_context": "Fictional tenant profile in Miyapur, Guntur."
+    },
+    {
+      "tenant_id": "TEN0031",
+      "name": "Mohini Mand",
+      "phone": "+91-9673975482",
+      "email": "tenant0031@example.test",
+      "city": "Guntur",
+      "property_id": "PG005",
+      "room_number": "A-355",
+      "communication_context": "Fictional tenant profile in Ameerpet, Guntur."
+    },
+    {
+      "tenant_id": "TEN0032",
+      "name": "Nidra Chahal",
+      "phone": "+91-9415198404",
+      "email": "tenant0032@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG001",
+      "room_number": "A-133",
+      "communication_context": "Fictional tenant profile in Kukatpally, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0033",
+      "name": "Watika Deol",
+      "phone": "+91-9937045807",
+      "email": "tenant0033@example.test",
+      "city": "Guntur",
+      "property_id": "PG004",
+      "room_number": "C-431",
+      "communication_context": "Fictional tenant profile in Gachibowli, Guntur."
+    },
+    {
+      "tenant_id": "TEN0034",
+      "name": "George Vyas",
+      "phone": "+91-9571437369",
+      "email": "tenant0034@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG001",
+      "room_number": "A-437",
+      "communication_context": "Fictional tenant profile in Kukatpally, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0035",
+      "name": "Noah Grewal",
+      "phone": "+91-9700300460",
+      "email": "tenant0035@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG003",
+      "room_number": "B-345",
+      "communication_context": "Fictional tenant profile in Miyapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0036",
+      "name": "Nathaniel Minhas",
+      "phone": "+91-9781607597",
+      "email": "tenant0036@example.test",
+      "city": "Guntur",
+      "property_id": "PG006",
+      "room_number": "A-484",
+      "communication_context": "Fictional tenant profile in Miyapur, Guntur."
+    },
+    {
+      "tenant_id": "TEN0037",
+      "name": "Hema Reddy",
+      "phone": "+91-9530123643",
+      "email": "tenant0037@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG002",
+      "room_number": "C-157",
+      "communication_context": "Fictional tenant profile in Madhapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0038",
+      "name": "Chanakya Sandal",
+      "phone": "+91-9324540309",
+      "email": "tenant0038@example.test",
+      "city": "Guntur",
+      "property_id": "PG004",
+      "room_number": "B-437",
+      "communication_context": "Fictional tenant profile in Gachibowli, Guntur."
+    },
+    {
+      "tenant_id": "TEN0039",
+      "name": "Michael Sharaf",
+      "phone": "+91-9307405469",
+      "email": "tenant0039@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG002",
+      "room_number": "A-115",
+      "communication_context": "Fictional tenant profile in Madhapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0040",
+      "name": "Geetika Varughese",
+      "phone": "+91-9120769283",
+      "email": "tenant0040@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG003",
+      "room_number": "A-173",
+      "communication_context": "Fictional tenant profile in Miyapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0041",
+      "name": "Rayaan Sampath",
+      "phone": "+91-9876679374",
+      "email": "tenant0041@example.test",
+      "city": "Guntur",
+      "property_id": "PG006",
+      "room_number": "B-376",
+      "communication_context": "Fictional tenant profile in Miyapur, Guntur."
+    },
+    {
+      "tenant_id": "TEN0042",
+      "name": "Omkaar Nayak",
+      "phone": "+91-9167073900",
+      "email": "tenant0042@example.test",
+      "city": "Guntur",
+      "property_id": "PG006",
+      "room_number": "C-416",
+      "communication_context": "Fictional tenant profile in Miyapur, Guntur."
+    },
+    {
+      "tenant_id": "TEN0043",
+      "name": "Hritik Garg",
+      "phone": "+91-9831135929",
+      "email": "tenant0043@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG001",
+      "room_number": "B-217",
+      "communication_context": "Fictional tenant profile in Kukatpally, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0044",
+      "name": "Rajata Salvi",
+      "phone": "+91-9643737671",
+      "email": "tenant0044@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG003",
+      "room_number": "B-470",
+      "communication_context": "Fictional tenant profile in Miyapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0045",
+      "name": "Varenya Deshpande",
+      "phone": "+91-9821579177",
+      "email": "tenant0045@example.test",
+      "city": "Guntur",
+      "property_id": "PG005",
+      "room_number": "A-116",
+      "communication_context": "Fictional tenant profile in Ameerpet, Guntur."
+    },
+    {
+      "tenant_id": "TEN0046",
+      "name": "Kashvi Kurian",
+      "phone": "+91-9392286034",
+      "email": "tenant0046@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG002",
+      "room_number": "B-127",
+      "communication_context": "Fictional tenant profile in Madhapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0047",
+      "name": "Chameli Nadkarni",
+      "phone": "+91-9221728585",
+      "email": "tenant0047@example.test",
+      "city": "Guntur",
+      "property_id": "PG005",
+      "room_number": "C-481",
+      "communication_context": "Fictional tenant profile in Ameerpet, Guntur."
+    },
+    {
+      "tenant_id": "TEN0048",
+      "name": "Harshil Sur",
+      "phone": "+91-9409793385",
+      "email": "tenant0048@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG003",
+      "room_number": "B-177",
+      "communication_context": "Fictional tenant profile in Miyapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0049",
+      "name": "Jeet Nanda",
+      "phone": "+91-9603088970",
+      "email": "tenant0049@example.test",
+      "city": "Guntur",
+      "property_id": "PG004",
+      "room_number": "B-353",
+      "communication_context": "Fictional tenant profile in Gachibowli, Guntur."
+    },
+    {
+      "tenant_id": "TEN0050",
+      "name": "Balvan Chandra",
+      "phone": "+91-9114998119",
+      "email": "tenant0050@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG001",
+      "room_number": "C-480",
+      "communication_context": "Fictional tenant profile in Kukatpally, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0051",
+      "name": "Vinaya Hayre",
+      "phone": "+91-9908035973",
+      "email": "tenant0051@example.test",
+      "city": "Guntur",
+      "property_id": "PG006",
+      "room_number": "A-280",
+      "communication_context": "Fictional tenant profile in Miyapur, Guntur."
+    },
+    {
+      "tenant_id": "TEN0052",
+      "name": "Maya Kant",
+      "phone": "+91-9105904093",
+      "email": "tenant0052@example.test",
+      "city": "Guntur",
+      "property_id": "PG005",
+      "room_number": "A-104",
+      "communication_context": "Fictional tenant profile in Ameerpet, Guntur."
+    },
+    {
+      "tenant_id": "TEN0053",
+      "name": "Krisha Pathak",
+      "phone": "+91-9286947679",
+      "email": "tenant0053@example.test",
+      "city": "Guntur",
+      "property_id": "PG004",
+      "room_number": "C-271",
+      "communication_context": "Fictional tenant profile in Gachibowli, Guntur."
+    },
+    {
+      "tenant_id": "TEN0054",
+      "name": "Krisha Ravi",
+      "phone": "+91-9878655894",
+      "email": "tenant0054@example.test",
+      "city": "Guntur",
+      "property_id": "PG006",
+      "room_number": "A-265",
+      "communication_context": "Fictional tenant profile in Miyapur, Guntur."
+    },
+    {
+      "tenant_id": "TEN0055",
+      "name": "Devika Bassi",
+      "phone": "+91-9481858273",
+      "email": "tenant0055@example.test",
+      "city": "Guntur",
+      "property_id": "PG004",
+      "room_number": "C-451",
+      "communication_context": "Fictional tenant profile in Gachibowli, Guntur."
+    },
+    {
+      "tenant_id": "TEN0056",
+      "name": "Chandresh Naidu",
+      "phone": "+91-9670621270",
+      "email": "tenant0056@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG003",
+      "room_number": "C-259",
+      "communication_context": "Fictional tenant profile in Miyapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0057",
+      "name": "Chatresh Narayanan",
+      "phone": "+91-9716874164",
+      "email": "tenant0057@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG003",
+      "room_number": "C-204",
+      "communication_context": "Fictional tenant profile in Miyapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0058",
+      "name": "Amol Ramesh",
+      "phone": "+91-9486010666",
+      "email": "tenant0058@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG001",
+      "room_number": "B-448",
+      "communication_context": "Fictional tenant profile in Kukatpally, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0059",
+      "name": "Kabir Narayanan",
+      "phone": "+91-9340501217",
+      "email": "tenant0059@example.test",
+      "city": "Hyderabad",
+      "property_id": "PG002",
+      "room_number": "B-153",
+      "communication_context": "Fictional tenant profile in Madhapur, Hyderabad."
+    },
+    {
+      "tenant_id": "TEN0060",
+      "name": "Logan Singh",
+      "phone": "+91-9340272513",
+      "email": "tenant0060@example.test",
+      "city": "Guntur",
+      "property_id": "PG004",
+      "room_number": "C-306",
+      "communication_context": "Fictional tenant profile in Gachibowli, Guntur."
+    }
+  ],
+  "rent_records": [
+    {
+      "rent_id": "RENT00001",
+      "tenant_id": "TEN0001",
+      "property_id": "PG001",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-11-01",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00002",
+      "tenant_id": "TEN0001",
+      "property_id": "PG001",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 10000,
+      "due_date": "2026-12-03",
+      "payment_status": "partial",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00003",
+      "tenant_id": "TEN0002",
+      "property_id": "PG005",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 7500,
+      "due_date": "2026-11-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00004",
+      "tenant_id": "TEN0002",
+      "property_id": "PG005",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-12-01",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00005",
+      "tenant_id": "TEN0003",
+      "property_id": "PG006",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-11-10",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00006",
+      "tenant_id": "TEN0003",
+      "property_id": "PG006",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 10000,
+      "due_date": "2026-12-10",
+      "payment_status": "partial",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00007",
+      "tenant_id": "TEN0004",
+      "property_id": "PG002",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 7000,
+      "due_date": "2026-11-07",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00008",
+      "tenant_id": "TEN0004",
+      "property_id": "PG002",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 7000,
+      "due_date": "2026-12-07",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00009",
+      "tenant_id": "TEN0005",
+      "property_id": "PG006",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 7500,
+      "due_date": "2026-11-01",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00010",
+      "tenant_id": "TEN0005",
+      "property_id": "PG006",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-12-07",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00011",
+      "tenant_id": "TEN0006",
+      "property_id": "PG002",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-11-10",
+      "payment_status": "partial",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00012",
+      "tenant_id": "TEN0006",
+      "property_id": "PG002",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 7500,
+      "due_date": "2026-12-10",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00013",
+      "tenant_id": "TEN0007",
+      "property_id": "PG002",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 10000,
+      "due_date": "2026-11-01",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00014",
+      "tenant_id": "TEN0007",
+      "property_id": "PG002",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-12-10",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00015",
+      "tenant_id": "TEN0008",
+      "property_id": "PG003",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 10000,
+      "due_date": "2026-11-10",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00016",
+      "tenant_id": "TEN0008",
+      "property_id": "PG003",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-12-03",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00017",
+      "tenant_id": "TEN0009",
+      "property_id": "PG005",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 11000,
+      "due_date": "2026-11-05",
+      "payment_status": "partial",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00018",
+      "tenant_id": "TEN0009",
+      "property_id": "PG005",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-12-01",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00019",
+      "tenant_id": "TEN0010",
+      "property_id": "PG001",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 11000,
+      "due_date": "2026-11-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00020",
+      "tenant_id": "TEN0010",
+      "property_id": "PG001",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 10000,
+      "due_date": "2026-12-01",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00021",
+      "tenant_id": "TEN0011",
+      "property_id": "PG004",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-11-01",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00022",
+      "tenant_id": "TEN0011",
+      "property_id": "PG004",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-12-01",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00023",
+      "tenant_id": "TEN0012",
+      "property_id": "PG003",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 10000,
+      "due_date": "2026-11-01",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00024",
+      "tenant_id": "TEN0012",
+      "property_id": "PG003",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 10000,
+      "due_date": "2026-12-10",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00025",
+      "tenant_id": "TEN0013",
+      "property_id": "PG002",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-11-10",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00026",
+      "tenant_id": "TEN0013",
+      "property_id": "PG002",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-12-01",
+      "payment_status": "partial",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00027",
+      "tenant_id": "TEN0014",
+      "property_id": "PG001",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 10000,
+      "due_date": "2026-11-10",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00028",
+      "tenant_id": "TEN0014",
+      "property_id": "PG001",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 11000,
+      "due_date": "2026-12-03",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00029",
+      "tenant_id": "TEN0015",
+      "property_id": "PG003",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-11-05",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00030",
+      "tenant_id": "TEN0015",
+      "property_id": "PG003",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 7500,
+      "due_date": "2026-12-10",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00031",
+      "tenant_id": "TEN0016",
+      "property_id": "PG005",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 11000,
+      "due_date": "2026-11-01",
+      "payment_status": "partial",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00032",
+      "tenant_id": "TEN0016",
+      "property_id": "PG005",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-12-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00033",
+      "tenant_id": "TEN0017",
+      "property_id": "PG006",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-11-07",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00034",
+      "tenant_id": "TEN0017",
+      "property_id": "PG006",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 10000,
+      "due_date": "2026-12-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00035",
+      "tenant_id": "TEN0018",
+      "property_id": "PG001",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-11-01",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00036",
+      "tenant_id": "TEN0018",
+      "property_id": "PG001",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 10000,
+      "due_date": "2026-12-01",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00037",
+      "tenant_id": "TEN0019",
+      "property_id": "PG002",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 7500,
+      "due_date": "2026-11-07",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00038",
+      "tenant_id": "TEN0019",
+      "property_id": "PG002",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-12-03",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00039",
+      "tenant_id": "TEN0020",
+      "property_id": "PG002",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 7000,
+      "due_date": "2026-11-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00040",
+      "tenant_id": "TEN0020",
+      "property_id": "PG002",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 7000,
+      "due_date": "2026-12-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00041",
+      "tenant_id": "TEN0021",
+      "property_id": "PG006",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-11-07",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00042",
+      "tenant_id": "TEN0021",
+      "property_id": "PG006",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-12-01",
+      "payment_status": "partial",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00043",
+      "tenant_id": "TEN0022",
+      "property_id": "PG002",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 11000,
+      "due_date": "2026-11-10",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00044",
+      "tenant_id": "TEN0022",
+      "property_id": "PG002",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 11000,
+      "due_date": "2026-12-10",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00045",
+      "tenant_id": "TEN0023",
+      "property_id": "PG005",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 10000,
+      "due_date": "2026-11-05",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00046",
+      "tenant_id": "TEN0023",
+      "property_id": "PG005",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-12-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00047",
+      "tenant_id": "TEN0024",
+      "property_id": "PG006",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-11-01",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00048",
+      "tenant_id": "TEN0024",
+      "property_id": "PG006",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-12-10",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00049",
+      "tenant_id": "TEN0025",
+      "property_id": "PG006",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-11-01",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00050",
+      "tenant_id": "TEN0025",
+      "property_id": "PG006",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 7000,
+      "due_date": "2026-12-05",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00051",
+      "tenant_id": "TEN0026",
+      "property_id": "PG006",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 7000,
+      "due_date": "2026-11-10",
+      "payment_status": "partial",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00052",
+      "tenant_id": "TEN0026",
+      "property_id": "PG006",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-12-03",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00053",
+      "tenant_id": "TEN0027",
+      "property_id": "PG002",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 7000,
+      "due_date": "2026-11-01",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00054",
+      "tenant_id": "TEN0027",
+      "property_id": "PG002",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 7500,
+      "due_date": "2026-12-01",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00055",
+      "tenant_id": "TEN0028",
+      "property_id": "PG005",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-11-07",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00056",
+      "tenant_id": "TEN0028",
+      "property_id": "PG005",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-12-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00057",
+      "tenant_id": "TEN0029",
+      "property_id": "PG006",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-11-05",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00058",
+      "tenant_id": "TEN0029",
+      "property_id": "PG006",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 11000,
+      "due_date": "2026-12-01",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00059",
+      "tenant_id": "TEN0030",
+      "property_id": "PG006",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 7500,
+      "due_date": "2026-11-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00060",
+      "tenant_id": "TEN0030",
+      "property_id": "PG006",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 11000,
+      "due_date": "2026-12-10",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00061",
+      "tenant_id": "TEN0031",
+      "property_id": "PG005",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-11-01",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00062",
+      "tenant_id": "TEN0031",
+      "property_id": "PG005",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-12-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00063",
+      "tenant_id": "TEN0032",
+      "property_id": "PG001",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-11-10",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00064",
+      "tenant_id": "TEN0032",
+      "property_id": "PG001",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 7000,
+      "due_date": "2026-12-03",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00065",
+      "tenant_id": "TEN0033",
+      "property_id": "PG004",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 7000,
+      "due_date": "2026-11-03",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00066",
+      "tenant_id": "TEN0033",
+      "property_id": "PG004",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-12-10",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00067",
+      "tenant_id": "TEN0034",
+      "property_id": "PG001",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-11-10",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00068",
+      "tenant_id": "TEN0034",
+      "property_id": "PG001",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-12-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00069",
+      "tenant_id": "TEN0035",
+      "property_id": "PG003",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-11-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00070",
+      "tenant_id": "TEN0035",
+      "property_id": "PG003",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-12-07",
+      "payment_status": "partial",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00071",
+      "tenant_id": "TEN0036",
+      "property_id": "PG006",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 7500,
+      "due_date": "2026-11-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00072",
+      "tenant_id": "TEN0036",
+      "property_id": "PG006",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-12-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00073",
+      "tenant_id": "TEN0037",
+      "property_id": "PG002",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-11-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00074",
+      "tenant_id": "TEN0037",
+      "property_id": "PG002",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-12-07",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00075",
+      "tenant_id": "TEN0038",
+      "property_id": "PG004",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-11-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00076",
+      "tenant_id": "TEN0038",
+      "property_id": "PG004",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 10000,
+      "due_date": "2026-12-01",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00077",
+      "tenant_id": "TEN0039",
+      "property_id": "PG002",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 7000,
+      "due_date": "2026-11-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00078",
+      "tenant_id": "TEN0039",
+      "property_id": "PG002",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-12-07",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00079",
+      "tenant_id": "TEN0040",
+      "property_id": "PG003",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-11-03",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00080",
+      "tenant_id": "TEN0040",
+      "property_id": "PG003",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 7500,
+      "due_date": "2026-12-07",
+      "payment_status": "partial",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00081",
+      "tenant_id": "TEN0041",
+      "property_id": "PG006",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-11-07",
+      "payment_status": "partial",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00082",
+      "tenant_id": "TEN0041",
+      "property_id": "PG006",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-12-07",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00083",
+      "tenant_id": "TEN0042",
+      "property_id": "PG006",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-11-03",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00084",
+      "tenant_id": "TEN0042",
+      "property_id": "PG006",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-12-07",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00085",
+      "tenant_id": "TEN0043",
+      "property_id": "PG001",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 7000,
+      "due_date": "2026-11-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00086",
+      "tenant_id": "TEN0043",
+      "property_id": "PG001",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-12-10",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00087",
+      "tenant_id": "TEN0044",
+      "property_id": "PG003",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-11-01",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00088",
+      "tenant_id": "TEN0044",
+      "property_id": "PG003",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-12-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00089",
+      "tenant_id": "TEN0045",
+      "property_id": "PG005",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-11-10",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00090",
+      "tenant_id": "TEN0045",
+      "property_id": "PG005",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-12-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00091",
+      "tenant_id": "TEN0046",
+      "property_id": "PG002",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-11-01",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00092",
+      "tenant_id": "TEN0046",
+      "property_id": "PG002",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-12-05",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00093",
+      "tenant_id": "TEN0047",
+      "property_id": "PG005",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 10000,
+      "due_date": "2026-11-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00094",
+      "tenant_id": "TEN0047",
+      "property_id": "PG005",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-12-01",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00095",
+      "tenant_id": "TEN0048",
+      "property_id": "PG003",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 10000,
+      "due_date": "2026-11-01",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00096",
+      "tenant_id": "TEN0048",
+      "property_id": "PG003",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-12-07",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00097",
+      "tenant_id": "TEN0049",
+      "property_id": "PG004",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-11-01",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00098",
+      "tenant_id": "TEN0049",
+      "property_id": "PG004",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 7500,
+      "due_date": "2026-12-05",
+      "payment_status": "partial",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00099",
+      "tenant_id": "TEN0050",
+      "property_id": "PG001",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-11-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00100",
+      "tenant_id": "TEN0050",
+      "property_id": "PG001",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-12-10",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00101",
+      "tenant_id": "TEN0051",
+      "property_id": "PG006",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-11-01",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00102",
+      "tenant_id": "TEN0051",
+      "property_id": "PG006",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-12-07",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00103",
+      "tenant_id": "TEN0052",
+      "property_id": "PG005",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 7000,
+      "due_date": "2026-11-01",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00104",
+      "tenant_id": "TEN0052",
+      "property_id": "PG005",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 7500,
+      "due_date": "2026-12-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00105",
+      "tenant_id": "TEN0053",
+      "property_id": "PG004",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 7500,
+      "due_date": "2026-11-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00106",
+      "tenant_id": "TEN0053",
+      "property_id": "PG004",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 7000,
+      "due_date": "2026-12-01",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00107",
+      "tenant_id": "TEN0054",
+      "property_id": "PG006",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-11-03",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00108",
+      "tenant_id": "TEN0054",
+      "property_id": "PG006",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8000,
+      "due_date": "2026-12-10",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00109",
+      "tenant_id": "TEN0055",
+      "property_id": "PG004",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-11-03",
+      "payment_status": "partial",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00110",
+      "tenant_id": "TEN0055",
+      "property_id": "PG004",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-12-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00111",
+      "tenant_id": "TEN0056",
+      "property_id": "PG003",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-11-07",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00112",
+      "tenant_id": "TEN0056",
+      "property_id": "PG003",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-12-10",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00113",
+      "tenant_id": "TEN0057",
+      "property_id": "PG003",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-11-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00114",
+      "tenant_id": "TEN0057",
+      "property_id": "PG003",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 7000,
+      "due_date": "2026-12-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00115",
+      "tenant_id": "TEN0058",
+      "property_id": "PG001",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-11-03",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00116",
+      "tenant_id": "TEN0058",
+      "property_id": "PG001",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-12-10",
+      "payment_status": "partial",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00117",
+      "tenant_id": "TEN0059",
+      "property_id": "PG002",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-11-10",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00118",
+      "tenant_id": "TEN0059",
+      "property_id": "PG002",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 8500,
+      "due_date": "2026-12-10",
+      "payment_status": "unpaid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00119",
+      "tenant_id": "TEN0060",
+      "property_id": "PG004",
+      "billing_month": "2026-11",
+      "monthly_rent_inr": 6500,
+      "due_date": "2026-11-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    },
+    {
+      "rent_id": "RENT00120",
+      "tenant_id": "TEN0060",
+      "property_id": "PG004",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 9000,
+      "due_date": "2026-12-05",
+      "payment_status": "paid",
+      "late_fee_per_day_inr": 100,
+      "grace_days": 3
+    }
+  ],
+  "payments": [
+    {
+      "payment_id": "PAY00001",
+      "rent_id": "RENT00001",
+      "amount_paid_inr": 8500,
+      "payment_date": "2026-11-06",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-295449"
+    },
+    {
+      "payment_id": "PAY00002",
+      "rent_id": "RENT00002",
+      "amount_paid_inr": 4728,
+      "payment_date": "2026-12-19",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-100395"
+    },
+    {
+      "payment_id": "PAY00003",
+      "rent_id": "RENT00003",
+      "amount_paid_inr": 7500,
+      "payment_date": "2026-11-11",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-727904"
+    },
+    {
+      "payment_id": "PAY00004",
+      "rent_id": "RENT00004",
+      "amount_paid_inr": 8500,
+      "payment_date": "2026-12-16",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-980973"
+    },
+    {
+      "payment_id": "PAY00005",
+      "rent_id": "RENT00005",
+      "amount_paid_inr": 8500,
+      "payment_date": "2026-11-24",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-832688"
+    },
+    {
+      "payment_id": "PAY00006",
+      "rent_id": "RENT00006",
+      "amount_paid_inr": 8889,
+      "payment_date": "2026-12-20",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-814057"
+    },
+    {
+      "payment_id": "PAY00007",
+      "rent_id": "RENT00007",
+      "amount_paid_inr": 7000,
+      "payment_date": "2026-11-09",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-925838"
+    },
+    {
+      "payment_id": "PAY00008",
+      "rent_id": "RENT00009",
+      "amount_paid_inr": 7500,
+      "payment_date": "2026-11-09",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-823708"
+    },
+    {
+      "payment_id": "PAY00009",
+      "rent_id": "RENT00011",
+      "amount_paid_inr": 6245,
+      "payment_date": "2026-11-06",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-992918"
+    },
+    {
+      "payment_id": "PAY00010",
+      "rent_id": "RENT00012",
+      "amount_paid_inr": 7500,
+      "payment_date": "2026-12-19",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-886270"
+    },
+    {
+      "payment_id": "PAY00011",
+      "rent_id": "RENT00013",
+      "amount_paid_inr": 10000,
+      "payment_date": "2026-11-19",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-471590"
+    },
+    {
+      "payment_id": "PAY00012",
+      "rent_id": "RENT00014",
+      "amount_paid_inr": 8000,
+      "payment_date": "2026-12-21",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-802088"
+    },
+    {
+      "payment_id": "PAY00013",
+      "rent_id": "RENT00017",
+      "amount_paid_inr": 5584,
+      "payment_date": "2026-11-14",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-407170"
+    },
+    {
+      "payment_id": "PAY00014",
+      "rent_id": "RENT00018",
+      "amount_paid_inr": 8000,
+      "payment_date": "2026-12-25",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-230371"
+    },
+    {
+      "payment_id": "PAY00015",
+      "rent_id": "RENT00019",
+      "amount_paid_inr": 11000,
+      "payment_date": "2026-11-24",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-798279"
+    },
+    {
+      "payment_id": "PAY00016",
+      "rent_id": "RENT00022",
+      "amount_paid_inr": 6500,
+      "payment_date": "2026-12-20",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-945466"
+    },
+    {
+      "payment_id": "PAY00017",
+      "rent_id": "RENT00026",
+      "amount_paid_inr": 2386,
+      "payment_date": "2026-12-25",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-443066"
+    },
+    {
+      "payment_id": "PAY00018",
+      "rent_id": "RENT00031",
+      "amount_paid_inr": 6328,
+      "payment_date": "2026-11-15",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-199039"
+    },
+    {
+      "payment_id": "PAY00019",
+      "rent_id": "RENT00032",
+      "amount_paid_inr": 8000,
+      "payment_date": "2026-12-15",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-332331"
+    },
+    {
+      "payment_id": "PAY00020",
+      "rent_id": "RENT00034",
+      "amount_paid_inr": 10000,
+      "payment_date": "2026-12-19",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-290757"
+    },
+    {
+      "payment_id": "PAY00021",
+      "rent_id": "RENT00039",
+      "amount_paid_inr": 7000,
+      "payment_date": "2026-11-21",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-452577"
+    },
+    {
+      "payment_id": "PAY00022",
+      "rent_id": "RENT00040",
+      "amount_paid_inr": 7000,
+      "payment_date": "2026-12-24",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-111404"
+    },
+    {
+      "payment_id": "PAY00023",
+      "rent_id": "RENT00041",
+      "amount_paid_inr": 8500,
+      "payment_date": "2026-11-12",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-297980"
+    },
+    {
+      "payment_id": "PAY00024",
+      "rent_id": "RENT00042",
+      "amount_paid_inr": 3576,
+      "payment_date": "2026-12-06",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-954352"
+    },
+    {
+      "payment_id": "PAY00025",
+      "rent_id": "RENT00043",
+      "amount_paid_inr": 11000,
+      "payment_date": "2026-11-02",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-311372"
+    },
+    {
+      "payment_id": "PAY00026",
+      "rent_id": "RENT00046",
+      "amount_paid_inr": 8500,
+      "payment_date": "2026-12-08",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-942150"
+    },
+    {
+      "payment_id": "PAY00027",
+      "rent_id": "RENT00048",
+      "amount_paid_inr": 9000,
+      "payment_date": "2026-12-03",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-289934"
+    },
+    {
+      "payment_id": "PAY00028",
+      "rent_id": "RENT00051",
+      "amount_paid_inr": 2574,
+      "payment_date": "2026-11-25",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-247366"
+    },
+    {
+      "payment_id": "PAY00029",
+      "rent_id": "RENT00054",
+      "amount_paid_inr": 7500,
+      "payment_date": "2026-12-01",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-210387"
+    },
+    {
+      "payment_id": "PAY00030",
+      "rent_id": "RENT00056",
+      "amount_paid_inr": 8000,
+      "payment_date": "2026-12-16",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-379650"
+    },
+    {
+      "payment_id": "PAY00031",
+      "rent_id": "RENT00059",
+      "amount_paid_inr": 7500,
+      "payment_date": "2026-11-04",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-261526"
+    },
+    {
+      "payment_id": "PAY00032",
+      "rent_id": "RENT00060",
+      "amount_paid_inr": 11000,
+      "payment_date": "2026-12-14",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-405775"
+    },
+    {
+      "payment_id": "PAY00033",
+      "rent_id": "RENT00062",
+      "amount_paid_inr": 6500,
+      "payment_date": "2026-12-25",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-746545"
+    },
+    {
+      "payment_id": "PAY00034",
+      "rent_id": "RENT00063",
+      "amount_paid_inr": 8000,
+      "payment_date": "2026-11-10",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-814195"
+    },
+    {
+      "payment_id": "PAY00035",
+      "rent_id": "RENT00066",
+      "amount_paid_inr": 9000,
+      "payment_date": "2026-12-10",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-206054"
+    },
+    {
+      "payment_id": "PAY00036",
+      "rent_id": "RENT00068",
+      "amount_paid_inr": 9000,
+      "payment_date": "2026-12-06",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-556917"
+    },
+    {
+      "payment_id": "PAY00037",
+      "rent_id": "RENT00069",
+      "amount_paid_inr": 6500,
+      "payment_date": "2026-11-03",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-630476"
+    },
+    {
+      "payment_id": "PAY00038",
+      "rent_id": "RENT00070",
+      "amount_paid_inr": 2425,
+      "payment_date": "2026-12-17",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-886694"
+    },
+    {
+      "payment_id": "PAY00039",
+      "rent_id": "RENT00071",
+      "amount_paid_inr": 7500,
+      "payment_date": "2026-11-04",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-243540"
+    },
+    {
+      "payment_id": "PAY00040",
+      "rent_id": "RENT00072",
+      "amount_paid_inr": 9000,
+      "payment_date": "2026-12-03",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-851124"
+    },
+    {
+      "payment_id": "PAY00041",
+      "rent_id": "RENT00073",
+      "amount_paid_inr": 6500,
+      "payment_date": "2026-11-14",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-649097"
+    },
+    {
+      "payment_id": "PAY00042",
+      "rent_id": "RENT00074",
+      "amount_paid_inr": 8000,
+      "payment_date": "2026-12-09",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-228084"
+    },
+    {
+      "payment_id": "PAY00043",
+      "rent_id": "RENT00075",
+      "amount_paid_inr": 8000,
+      "payment_date": "2026-11-23",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-162351"
+    },
+    {
+      "payment_id": "PAY00044",
+      "rent_id": "RENT00076",
+      "amount_paid_inr": 10000,
+      "payment_date": "2026-12-11",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-824470"
+    },
+    {
+      "payment_id": "PAY00045",
+      "rent_id": "RENT00077",
+      "amount_paid_inr": 7000,
+      "payment_date": "2026-11-03",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-115951"
+    },
+    {
+      "payment_id": "PAY00046",
+      "rent_id": "RENT00078",
+      "amount_paid_inr": 8000,
+      "payment_date": "2026-12-02",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-189637"
+    },
+    {
+      "payment_id": "PAY00047",
+      "rent_id": "RENT00080",
+      "amount_paid_inr": 3350,
+      "payment_date": "2026-12-10",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-830443"
+    },
+    {
+      "payment_id": "PAY00048",
+      "rent_id": "RENT00081",
+      "amount_paid_inr": 7012,
+      "payment_date": "2026-11-01",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-231514"
+    },
+    {
+      "payment_id": "PAY00049",
+      "rent_id": "RENT00082",
+      "amount_paid_inr": 6500,
+      "payment_date": "2026-12-01",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-238286"
+    },
+    {
+      "payment_id": "PAY00050",
+      "rent_id": "RENT00084",
+      "amount_paid_inr": 6500,
+      "payment_date": "2026-12-24",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-868869"
+    },
+    {
+      "payment_id": "PAY00051",
+      "rent_id": "RENT00085",
+      "amount_paid_inr": 7000,
+      "payment_date": "2026-11-22",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-659998"
+    },
+    {
+      "payment_id": "PAY00052",
+      "rent_id": "RENT00086",
+      "amount_paid_inr": 9000,
+      "payment_date": "2026-12-02",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-713481"
+    },
+    {
+      "payment_id": "PAY00053",
+      "rent_id": "RENT00087",
+      "amount_paid_inr": 8000,
+      "payment_date": "2026-11-01",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-194188"
+    },
+    {
+      "payment_id": "PAY00054",
+      "rent_id": "RENT00088",
+      "amount_paid_inr": 6500,
+      "payment_date": "2026-12-24",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-774019"
+    },
+    {
+      "payment_id": "PAY00055",
+      "rent_id": "RENT00089",
+      "amount_paid_inr": 8500,
+      "payment_date": "2026-11-11",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-757127"
+    },
+    {
+      "payment_id": "PAY00056",
+      "rent_id": "RENT00090",
+      "amount_paid_inr": 8500,
+      "payment_date": "2026-12-15",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-412665"
+    },
+    {
+      "payment_id": "PAY00057",
+      "rent_id": "RENT00091",
+      "amount_paid_inr": 9000,
+      "payment_date": "2026-11-07",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-999574"
+    },
+    {
+      "payment_id": "PAY00058",
+      "rent_id": "RENT00093",
+      "amount_paid_inr": 10000,
+      "payment_date": "2026-11-06",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-160437"
+    },
+    {
+      "payment_id": "PAY00059",
+      "rent_id": "RENT00094",
+      "amount_paid_inr": 8500,
+      "payment_date": "2026-12-05",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-833948"
+    },
+    {
+      "payment_id": "PAY00060",
+      "rent_id": "RENT00095",
+      "amount_paid_inr": 10000,
+      "payment_date": "2026-11-14",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-308474"
+    },
+    {
+      "payment_id": "PAY00061",
+      "rent_id": "RENT00096",
+      "amount_paid_inr": 8500,
+      "payment_date": "2026-12-14",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-929602"
+    },
+    {
+      "payment_id": "PAY00062",
+      "rent_id": "RENT00098",
+      "amount_paid_inr": 6117,
+      "payment_date": "2026-12-15",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-256585"
+    },
+    {
+      "payment_id": "PAY00063",
+      "rent_id": "RENT00099",
+      "amount_paid_inr": 8000,
+      "payment_date": "2026-11-09",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-887620"
+    },
+    {
+      "payment_id": "PAY00064",
+      "rent_id": "RENT00100",
+      "amount_paid_inr": 9000,
+      "payment_date": "2026-12-19",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-148550"
+    },
+    {
+      "payment_id": "PAY00065",
+      "rent_id": "RENT00101",
+      "amount_paid_inr": 9000,
+      "payment_date": "2026-11-23",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-107375"
+    },
+    {
+      "payment_id": "PAY00066",
+      "rent_id": "RENT00102",
+      "amount_paid_inr": 8000,
+      "payment_date": "2026-12-24",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-375153"
+    },
+    {
+      "payment_id": "PAY00067",
+      "rent_id": "RENT00104",
+      "amount_paid_inr": 7500,
+      "payment_date": "2026-12-06",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-394392"
+    },
+    {
+      "payment_id": "PAY00068",
+      "rent_id": "RENT00105",
+      "amount_paid_inr": 7500,
+      "payment_date": "2026-11-07",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-600923"
+    },
+    {
+      "payment_id": "PAY00069",
+      "rent_id": "RENT00109",
+      "amount_paid_inr": 8454,
+      "payment_date": "2026-11-17",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-286952"
+    },
+    {
+      "payment_id": "PAY00070",
+      "rent_id": "RENT00110",
+      "amount_paid_inr": 9000,
+      "payment_date": "2026-12-02",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-589940"
+    },
+    {
+      "payment_id": "PAY00071",
+      "rent_id": "RENT00111",
+      "amount_paid_inr": 9000,
+      "payment_date": "2026-11-24",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-205925"
+    },
+    {
+      "payment_id": "PAY00072",
+      "rent_id": "RENT00113",
+      "amount_paid_inr": 8500,
+      "payment_date": "2026-11-22",
+      "payment_method": "Card",
+      "verification_status": "verified",
+      "reference": "SYNTH-433656"
+    },
+    {
+      "payment_id": "PAY00073",
+      "rent_id": "RENT00114",
+      "amount_paid_inr": 7000,
+      "payment_date": "2026-12-15",
+      "payment_method": "Bank Transfer",
+      "verification_status": "verified",
+      "reference": "SYNTH-771882"
+    },
+    {
+      "payment_id": "PAY00074",
+      "rent_id": "RENT00115",
+      "amount_paid_inr": 8500,
+      "payment_date": "2026-11-05",
+      "payment_method": "UPI",
+      "verification_status": "verified",
+      "reference": "SYNTH-744412"
+    },
+    {
+      "payment_id": "PAY00075",
+      "rent_id": "RENT00116",
+      "amount_paid_inr": 1328,
+      "payment_date": "2026-12-07",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-687829"
+    },
+    {
+      "payment_id": "PAY00076",
+      "rent_id": "RENT00117",
+      "amount_paid_inr": 6500,
+      "payment_date": "2026-11-10",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-991823"
+    },
+    {
+      "payment_id": "PAY00077",
+      "rent_id": "RENT00119",
+      "amount_paid_inr": 6500,
+      "payment_date": "2026-11-03",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-288172"
+    },
+    {
+      "payment_id": "PAY00078",
+      "rent_id": "RENT00120",
+      "amount_paid_inr": 9000,
+      "payment_date": "2026-12-19",
+      "payment_method": "Cash",
+      "verification_status": "verified",
+      "reference": "SYNTH-396580"
+    }
+  ]
+}
