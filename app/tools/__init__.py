@@ -2,6 +2,7 @@
 """Complete LangChain tool registry for PG-03 Rent Collection Agent."""
 
 from langchain_core.tools import tool
+from app.tools.knowledge_base import retrieve_documents
 
 # Original demonstration tools (backward compatibility)
 from app.tools.example_tool import lookup_record, send_message
@@ -140,6 +141,14 @@ def generate_payment_receipt(payment_id: str) -> dict:
     """Generate a demo payment receipt only for verified payments."""
     return _generate_payment_receipt(payment_id)
 
+# --------------------------------------------------
+# 7. KNOWLEDGE BASE RETRIEVAL
+# --------------------------------------------------
+
+@tool
+def retrieve_knowledge(query: str) -> dict:
+    """Search rent policies, payment policies, and tenant FAQ documents."""
+    return retrieve_documents(query)
 
 # --------------------------------------------------
 # 7. COMPLETE TOOL REGISTRY
@@ -171,6 +180,9 @@ TOOLS = [
     # Documents
     generate_rent_statement,
     generate_payment_receipt,
+
+    # Knowledge retrieval
+    retrieve_knowledge,
 ]
 
 

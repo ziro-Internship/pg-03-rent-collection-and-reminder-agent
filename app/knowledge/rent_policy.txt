@@ -1,0 +1,18 @@
+RENT POLICY
+
+The rent due date for a tenant is determined by the
+tenant's rental agreement.
+
+The applicable late fee, grace period, and other charges
+must be checked against the signed rental agreement
+or the property's approved rent policy.
+
+The agent must not invent rent amounts, due dates,
+late fees, or grace periods.
+
+If the rental agreement does not contain the required
+information, the agent should ask the user to contact
+the property manager.
+
+A rent reminder is only a draft until it is approved
+through the appropriate workflow.

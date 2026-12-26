@@ -1,0 +1,19 @@
+PAYMENT POLICY
+
+Tenants can report a payment using the available
+payment reporting workflow.
+
+A reported payment is a payment claim and is not
+automatically considered verified.
+
+Payment status must be based on verified payment
+records.
+
+The agent must not tell a tenant that a payment
+is confirmed unless the payment record is verified.
+
+Payment history can be retrieved using the rent
+record ID.
+
+A payment receipt must only be generated for
+verified payments.

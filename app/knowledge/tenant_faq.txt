@@ -1,0 +1,28 @@
+TENANT FREQUENTLY ASKED QUESTIONS
+
+QUESTION: How can I check my rent status?
+
+ANSWER: The rent collection agent can search rent
+records using a tenant name, tenant ID, rent ID,
+property, or billing month.
+
+QUESTION: How can I report a payment?
+
+ANSWER: A tenant can submit a payment claim with
+the rent record ID, amount, payment method, and date.
+The claim remains pending until verification.
+
+QUESTION: Can I receive a payment receipt?
+
+ANSWER: A receipt can only be generated when the
+payment is verified.
+
+QUESTION: How can I check previous payments?
+
+ANSWER: The agent can retrieve payment history
+using the rent record ID.
+
+QUESTION: What if I disagree with a late fee?
+
+ANSWER: The tenant should contact the property
+manager and refer to the signed rental agreement.

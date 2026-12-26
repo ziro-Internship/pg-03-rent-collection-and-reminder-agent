@@ -1,4 +1,3 @@
-
 """LLM configuration and offline tool-calling fallback."""
 
 import os
@@ -23,6 +22,7 @@ class OfflineLLM:
     def invoke(self, messages: list[BaseMessage]) -> AIMessage:
         last = messages[-1]
 
+        # Process the result returned by a tool.
         if isinstance(last, ToolMessage):
             return AIMessage(
                 content=f"Here is what I found: {last.content}"
@@ -34,7 +34,67 @@ class OfflineLLM:
         text = str(last.content).strip()
         lower = text.lower()
 
-        # Original demonstration: record lookup
+        # --------------------------------------------------
+        # 1. BASIC CONVERSATION MEMORY
+        # --------------------------------------------------
+
+        if any(phrase in lower for phrase in [
+            "what is my name",
+            "what's my name",
+            "do you remember my name",
+        ]):
+            for message in reversed(messages[:-1]):
+                if isinstance(message, HumanMessage):
+                    match = re.search(
+                        r"\bmy name is ([A-Za-z][A-Za-z ]*)",
+                        str(message.content),
+                        re.I,
+                    )
+
+                    if match:
+                        name = match.group(1).strip().rstrip(" .!?")
+                        return AIMessage(
+                            content=f"Your name is {name}."
+                        )
+
+            return AIMessage(
+                content="I don't know your name yet. Please tell me your name."
+            )
+
+        # --------------------------------------------------
+        # 2. DOCUMENT KNOWLEDGE RETRIEVAL
+        # --------------------------------------------------
+
+        knowledge_keywords = [
+            "rent policy",
+            "late payment",
+            "late fee",
+            "grace period",
+            "payment policy",
+            "payment procedure",
+            "payment verification",
+            "verified payment",
+            "payment receipt",
+            "tenant faq",
+            "rental agreement",
+            "property procedure",
+            "how can i pay",
+            "how do i pay",
+            "how can i check my rent",
+            "what happens if i pay late",
+        ]
+
+        if any(keyword in lower for keyword in knowledge_keywords):
+            if "retrieve_knowledge" in self.available_tools:
+                return self._call(
+                    "retrieve_knowledge",
+                    {"query": text},
+                )
+
+        # --------------------------------------------------
+        # 3. ORIGINAL DEMONSTRATION: RECORD LOOKUP
+        # --------------------------------------------------
+
         found = re.search(
             r"(?:find|look ?up|search)\s+(.+)",
             text,
@@ -50,7 +110,10 @@ class OfflineLLM:
                     {"query": query},
                 )
 
-        # Original demonstration: send a message
+        # --------------------------------------------------
+        # 4. ORIGINAL DEMONSTRATION: SEND MESSAGE
+        # --------------------------------------------------
+
         sent = re.search(
             r"(?:send|message)\s+(\w+)\s*[:,-]\s*(.+)",
             text,
@@ -66,7 +129,10 @@ class OfflineLLM:
                 },
             )
 
-        # Rent-management tenant lookup
+        # --------------------------------------------------
+        # 5. TENANT LOOKUP
+        # --------------------------------------------------
+
         if any(x in lower for x in [
             "find tenant",
             "search tenant",
@@ -84,7 +150,10 @@ class OfflineLLM:
                 {"query": query},
             )
 
-        # Rent-management search
+        # --------------------------------------------------
+        # 6. RENT RECORD SEARCH
+        # --------------------------------------------------
+
         if any(x in lower for x in [
             "rent status",
             "rent records",
@@ -101,7 +170,10 @@ class OfflineLLM:
                 {"query": rent_id.group(0) if rent_id else ""},
             )
 
-        # Payment history
+        # --------------------------------------------------
+        # 7. PAYMENT HISTORY
+        # --------------------------------------------------
+
         if "payment history" in lower:
             rent_id = re.search(
                 r"\bRNT-[A-Za-z0-9-]+\b",
@@ -118,8 +190,8 @@ class OfflineLLM:
         return AIMessage(
             content=(
                 "I can look up records, find tenants, search rent records, "
-                "and retrieve payment history. Please provide a search term "
-                "or rent ID."
+                "retrieve payment history, and search rent policy documents. "
+                "Please provide more details about your request."
             )
         )
 
