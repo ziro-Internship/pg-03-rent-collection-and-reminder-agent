@@ -1,4 +1,3 @@
-
 """Shared state for the PG-03 LangGraph agent."""
 
 from typing import Annotated, Any, TypedDict
@@ -12,11 +11,11 @@ class AgentState(TypedDict, total=False):
     # Conversation history
     messages: Annotated[list[BaseMessage], add_messages]
 
-    # Risky operation waiting for approval
+    # Exact tool call waiting for human approval
     pending_action: dict[str, Any] | None
 
-    # Human approval status
-    approved: bool
+    # ID of the specific action approved by the user
+    approved_action_id: str | None
 
     # Structured response
     response: dict[str, Any]

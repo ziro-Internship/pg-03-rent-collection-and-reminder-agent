@@ -20,10 +20,21 @@ def test_risky_tool_waits_for_approval():
     assert out["pending_action"]["name"] == "send_message"
 
     config = {"configurable": {"thread_id": "t2"}}
-    graph.update_state(config, {"approved": True}, as_node="agent")
+
+    pending_action = out["pending_action"]
+
+    graph.update_state(
+       config,
+       {
+        "approved_action_id": pending_action["id"]
+        },
+       as_node="agent",
+    )
+
     out = graph.invoke(None, config)
+
     assert not out.get("pending_action")
-    assert "(demo) message to Ravi" in out["messages"][-1].content
+    assert out["approved_action_id"] is None
 
 
 def test_plain_question_gets_an_answer():

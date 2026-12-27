@@ -1,8 +1,7 @@
-
 """HTTP API for the PG-03 Rent Collection Agent."""
 
 from dotenv import load_dotenv
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from langchain_core.messages import HumanMessage
 from pydantic import BaseModel, Field
 
@@ -25,6 +24,7 @@ class ChatIn(BaseModel):
 
 class ApproveIn(BaseModel):
     thread_id: str = Field(min_length=1, max_length=100)
+    action_id: str = Field(min_length=1, max_length=100)
     approve: bool
 
 
@@ -65,30 +65,51 @@ def approve(body: ApproveIn):
         }
     }
 
+    # Read the actual pending action from checkpointed state.
+    current = graph.get_state(config)
+    pending = current.values.get("pending_action")
+
+    if not pending:
+        raise HTTPException(
+            status_code=409,
+            detail="There is no pending action to approve or reject.",
+        )
+
+    # Prevent approval or rejection of a different action.
+    if pending.get("id") != body.action_id:
+        raise HTTPException(
+            status_code=409,
+            detail="Action ID does not match the pending action.",
+        )
+
     if not body.approve:
+        cancelled_response = make_response(
+            status="success",
+            message="Action cancelled by the user.",
+            tool_used=pending.get("name"),
+        )
+
         graph.update_state(
             config,
             {
                 "pending_action": None,
-                "response": make_response(
-                    status="success",
-                    message="Okay, the requested action was cancelled.",
-                ),
+                "approved_action_id": None,
+                "response": cancelled_response,
             },
         )
 
         return {
-            "reply": "Okay, I won't do that.",
+            "reply": "Okay, I won't execute that action.",
             "pending_action": None,
-            "response": make_response(
-                status="success",
-                message="Action cancelled by the user.",
-            ),
+            "response": cancelled_response,
         }
 
+    # Authorize only this exact tool call.
     graph.update_state(
         config,
-        {"approved": True},
+        {
+            "approved_action_id": body.action_id,
+        },
         as_node="agent",
     )
 
