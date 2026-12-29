@@ -1,13 +1,107 @@
-# Day 14: scripted test conversations. Aim for 20+.
-# Each case: what the user says, and what a good answer must contain (case-insensitive)
-# and/or which tool must be called.
+
+# Day 14: scripted test conversations
+# Each case checks expected response text, tool calls,
+# or pending approval.
+
+# 1. Basic lookup and small talk
 - id: lookup-city
   say: find Hyderabad
   expect_tool: lookup_record
   expect_text: [found]
+
 - id: risky-action-asks-first
   say: "send Ravi: your payment is due"
   expect_pending: send_message
+
 - id: small-talk
   say: hello
   expect_text: [look up]
+
+- id: morning-greeting
+  say: good morning
+  expect_text: [look up]
+
+- id: evening-greeting
+  say: good evening
+  expect_text: [look up]
+
+# 2. Tenant lookup
+- id: find-tenant
+  say: find tenant Ravi
+  expect_tool: lookup_tenant
+
+- id: search-tenant
+  say: search tenant Ravi
+  expect_tool: lookup_tenant
+
+- id: tenant-details
+  say: tenant details for Ravi
+  expect_tool: lookup_tenant
+
+- id: find-tenant-details
+  say: find details of tenant Ravi
+  expect_tool: lookup_tenant
+
+# 3. Rent record lookup
+- id: rent-status
+  say: rent status RENT-1001
+  expect_tool: search_rent_records
+
+- id: pending-rent
+  say: pending rent RENT-1001
+  expect_tool: search_rent_records
+
+- id: search-rent
+  say: search rent RENT-1001
+  expect_tool: search_rent_records
+
+# 4. Payment history
+- id: payment-history
+  say: payment history for RENT-1001
+  expect_tool: get_payment_history
+
+- id: payment-history-missing-id
+  say: payment history
+  expect_text: [rent record ID]
+
+# 5. Policy and knowledge retrieval
+- id: late-payment-policy
+  say: What is the late payment policy?
+  expect_tool: retrieve_knowledge
+
+- id: rent-due-date
+  say: What is the rent due date?
+  expect_tool: retrieve_knowledge
+
+- id: grace-period
+  say: What is the grace period?
+  expect_tool: retrieve_knowledge
+
+- id: late-fee
+  say: What is the late fee?
+  expect_tool: retrieve_knowledge
+
+- id: payment-verification
+  say: How are payments verified?
+  expect_tool: retrieve_knowledge
+
+- id: payment-receipt
+  say: How do I get a payment receipt?
+  expect_tool: retrieve_knowledge
+
+- id: payment-procedure
+  say: How can I pay my rent?
+  expect_tool: retrieve_knowledge
+
+- id: late-payment-consequence
+  say: What happens if I pay late?
+  expect_tool: retrieve_knowledge
+
+# 6. General assistance and fallback
+- id: general-help
+  say: Can you help me?
+  expect_text: [rent records]
+
+- id: unsupported-request
+  say: Tell me about your available services
+  expect_text: [Finding tenants]
