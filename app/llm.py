@@ -332,6 +332,7 @@ class OfflineLLM:
 
             return AIMessage(content="\n".join(lines))
 
+        
         # ----------------------------------------------
         # Knowledge retrieval result
         # ----------------------------------------------
@@ -353,15 +354,41 @@ class OfflineLLM:
             # Prefer the document most relevant to the question.
             preferred_source = None
 
-            if "rent" in query or "late fee" in query:
+            rent_terms = [
+                "late payment",
+                "late fee",
+                "grace period",
+                "rent due",
+                "rent policy",
+                "rental agreement",
+                "due date",
+            ]
+
+            payment_terms = [
+                "payment verification",
+                "verify payment",
+                "verified payment",
+                "payment receipt",
+                "payment claim",
+                "payment history",
+                "payment method",
+                "payment procedure",
+                "payment policy",
+                "how do i pay",
+                "how can i pay",
+            ]
+
+            # Rent-specific questions get priority.
+            if any(term in query for term in rent_terms):
                 preferred_source = "rent_policy.txt"
 
-            if any(term in query for term in [
-                "payment",
-                "receipt",
-                "verify",
-                "verification",
-            ]):
+            elif any(term in query for term in payment_terms):
+                preferred_source = "payment_policy.txt"
+
+            elif "rent" in query:
+                preferred_source = "rent_policy.txt"
+
+            elif "payment" in query:
                 preferred_source = "payment_policy.txt"
 
             if preferred_source:
@@ -397,6 +424,30 @@ class OfflineLLM:
             ])
 
             return AIMessage(content="\n".join(lines))
+
+        # Generic tool results
+        if content.get("success") is False:
+            return AIMessage(
+                content=content.get(
+                    "message",
+                    "The requested operation could not be completed."
+                )
+            )
+
+        if tool_message.name == "lookup_record":
+            return AIMessage(
+                content=f"Here is what I found:\n{content}"
+            )
+
+        if "message" in content:
+            return AIMessage(content=str(content["message"]))
+
+        if "count" in content and content["count"] == 0:
+            return AIMessage(content="No matching records were found.")
+
+        return AIMessage(
+            content=f"Here is what I found:\n{json.dumps(content, indent=2, ensure_ascii=False)}"
+        )
 
         # Generic tool results
         if content.get("success") is False:
