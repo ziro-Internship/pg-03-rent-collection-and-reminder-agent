@@ -41,6 +41,7 @@ class OfflineLLM:
         # 2. BASIC GREETINGS
         # --------------------------------------------------
 
+        
         if re.fullmatch(
             r"(hi|hello|hey|good morning|good afternoon|good evening)"
             r"[!. ]*",
@@ -49,11 +50,13 @@ class OfflineLLM:
             return AIMessage(
                 content=(
                     "Hello! Welcome to the PG Rent Assistant. "
-                    "I can help you find tenants, check rent records, "
-                    "retrieve payment history, and answer questions "
-                    "about rent and payment policies. How can I help you?"
+                    "I can help you look up tenants and rent records, "
+                    "check payment history, and answer questions "
+                    "about rent and payment policies. "
+                    "How can I help you?"
                 )
             )
+
 
         # --------------------------------------------------
         # 3. BASIC CONVERSATION MEMORY
