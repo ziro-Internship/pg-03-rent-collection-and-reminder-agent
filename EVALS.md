@@ -1,71 +1,120 @@
-# Day 14 – Agent Evaluation
+# PG Rent Collection Agent – Evaluation Report v2
 
-## 1. Objective
+**Day:** 15  
+**Date:** 29 December 2026
 
-Evaluate the PG Rent Collection and Reminder Agent using scripted conversations to verify that it responds appropriately, selects the correct tools, and requests approval before performing risky actions.
+## 1. Overview
 
-## 2. Evaluation Structure
+The PG Rent Collection and Reminder Agent was evaluated using scripted conversations and automated unit tests.
 
-The evaluation suite contains 24 scripted test cases stored in `evals/conversations.yaml`.
+Day 15 introduced Langfuse tracing to improve observability of the LangGraph workflow, including agent execution, approval handling and tool calls.
 
-| Category | Test coverage |
-|---|---|
-| Basic lookup and small talk | Greetings and general lookup |
-| Tenant lookup | Finding and searching tenant records |
-| Rent record lookup | Rent status and pending rent |
-| Payment history | Payment history and missing ID handling |
-| Policy retrieval | Late fees, due dates, grace periods and payment procedures |
-| Human approval | Approval requirement for outgoing messages |
-| General assistance | Fallback responses and unsupported requests |
+## 2. Evaluation Results
 
-## 3. Evaluation Method
+### Automated Test Suite
 
-The evaluation script is located at `evals/run_evals.py`.
+| Metric | Result |
+|---|---:|
+| Total tests | 67 |
+| Passed | 67 |
+| Failed | 0 |
+| Pass rate | 100% |
+| Execution time | 3.22 seconds |
 
-Each test case can validate:
+### Scripted Conversation Evaluations
 
-- **Expected text:** Checks whether required phrases appear in the agent's final response.
-- **Expected tool:** Checks whether the expected tool was called.
-- **Expected pending action:** Checks whether the agent waits for approval before executing a risky action.
+| Metric | Result |
+|---|---:|
+| Total conversations | 24 |
+| Passed | 24 |
+| Failed | 0 |
+| Pass rate | 100% |
 
-Text comparisons are case-insensitive.
+Evaluation categories include:
 
-## 4. Running Evaluations
+- Greetings and small talk
+- Tenant lookup
+- Rent record lookup
+- Payment history
+- Rent and payment policy retrieval
+- Human approval for risky actions
+- General assistance and fallback handling
 
-Run the following command from the project root:
+## 3. Langfuse Tracing Integration
+
+Langfuse was integrated with the LangGraph application using the Langfuse Python SDK and LangChain callback handler.
+
+### Traced workflow
+
+The tracing dashboard captures:
+
+- Root LangGraph execution
+- Agent node execution
+- Conditional routing after agent execution
+- Approval node execution
+- Routing after approval
+- Tool calls and their arguments
+
+### Trace verification
+
+A live trace was successfully received in the Langfuse dashboard.
+
+The tested reminder request was:
+
+`Send Ravi: Your rent reminder is ready`
+
+The trace showed the agent workflow, approval checks and `send_message` tool call.
+
+Tracing confirms tool execution activity; it does not independently confirm external message delivery.
+
+## 4. Observability Benefits
+
+Langfuse provides visibility into:
+
+1. Agent execution flow.
+2. Tool selection and invocation.
+3. Workflow execution duration.
+4. Inputs and outputs of traced operations.
+5. Potential execution errors and bottlenecks.
+
+This makes debugging and monitoring easier as the application grows.
+
+## 5. Failure Analysis
+
+The 24 scripted evaluation cases passed.
+
+No failures were reported by the current evaluation suite. Therefore, no evaluation-specific behavioural fixes were required during this verification run.
+
+## 6. Running Evaluations
+
+Run the automated test suite:
+
+```bash
+python -m pytest -q
+```
+
+Run scripted agent evaluations:
 
 ```bash
 python evals/run_evals.py
 ```
 
-The script:
-1. Loads scripted conversations from `evals/conversations.yaml`.
-2. Builds the agent graph.
-3. Executes each conversation.
-4. Checks expected text, tool calls and approval state.
-5. Calculates the overall pass rate.
-6. Generates `evals/report.md`.
-
-## 5. Pass Rate Calculation
-
-Pass rate is calculated as:
-
-**Pass Rate = (Passed Test Cases / Total Test Cases) × 100**
-
-A test passes only when all its configured expectations are satisfied.
-
-## 6. Evaluation Report
-
-The actual evaluation results are generated automatically in:
+The evaluation runner generates:
 
 `evals/report.md`
 
-The report contains the pass rate, individual test results and failure descriptions.
+## 7. Known Limitations
 
-## 7. Limitations
-
-These are deterministic scripted evaluations. They validate expected response phrases, tool routing and approval behaviour. They do not independently measure semantic answer quality, factual correctness across all documents, or real-world message delivery.
+- Scripted evaluations check configured text, tool calls and approval states; they do not independently establish complete semantic correctness.
+- Langfuse tracing depends on valid API credentials and network connectivity.
+- Trace visibility does not guarantee external message delivery.
+- Real-world SMS and payment gateway integrations are outside the current demo implementation.
+- Sensitive tenant information should not be used in tracing demonstrations.
 
 ## 8. Conclusion
 
-The evaluation suite provides a repeatable way to test the PG Rent Collection and Reminder Agent and identify regressions as new capabilities are added.
+The agent successfully passed all 67 automated tests and all 24 scripted conversation evaluations.
+
+Langfuse tracing was integrated and verified through the dashboard, providing visibility into the internal LangGraph execution and approval workflow.
+
+**Final evaluation pass rate: 100% (24/24).**

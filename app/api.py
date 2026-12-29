@@ -1,6 +1,6 @@
 
 """HTTP API for the PG-03 Rent Collection Agent."""
-
+import os
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -11,8 +11,26 @@ from pydantic import BaseModel, Field
 
 from app.graph import build_graph, make_response
 from app.logger import logger
+from langfuse import get_client
+from langfuse.langchain import CallbackHandler
 
 load_dotenv()
+
+def get_langfuse_config(config: dict) -> dict:
+    """Attach Langfuse tracing to a graph invocation."""
+    if not os.getenv("LANGFUSE_PUBLIC_KEY") or not os.getenv("LANGFUSE_SECRET_KEY"):
+        return config
+
+    handler = CallbackHandler()
+
+    return {
+        **config,
+        "callbacks": [handler],
+        "metadata": {
+            **config.get("metadata", {}),
+            "langfuse_session_id": config["configurable"]["thread_id"],
+        },
+    }
 
 app = FastAPI(
     title="PG-03 Rent Collection Agent",
@@ -50,14 +68,16 @@ def chat(body: ChatIn):
     logger.info("Chat request received | thread_id=%s", body.thread_id)
 
     try:
+        trace_config = get_langfuse_config(config)
+
         out = graph.invoke(
-            {
-                "messages": [
-                    HumanMessage(content=body.message)
-                ]
-            },
-            config,
-        )
+        {
+            "messages": [
+             HumanMessage(content=body.message)
+            ]
+        },
+    trace_config,
+)
 
         logger.info("Chat request completed | thread_id=%s", body.thread_id)
 
@@ -154,7 +174,8 @@ def approve(body: ApproveIn):
             as_node="agent",
         )
 
-        out = graph.invoke(None, config)
+        trace_config = get_langfuse_config(config)
+        out = graph.invoke(None, trace_config)
 
         logger.info(
             "Approved action processed | thread_id=%s",
