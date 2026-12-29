@@ -6,7 +6,7 @@ from datetime import date, datetime
 from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from pathlib import Path
 from uuid import uuid4
-
+from app.logger import logger
 
 DEFAULT_DATA = Path(__file__).resolve().parents[2] / "data" / "rent_demo.json"
 DEFAULT_OUTBOX = Path(__file__).resolve().parents[2] / "data" / "message_outbox.json"
@@ -69,11 +69,20 @@ def _read(path, default):
     p = Path(path)
 
     if not p.exists():
+        logger.warning("File not found: %s", p.name)
         return default
 
-    with p.open(encoding="utf-8") as f:
-        return json.load(f)
+    try:
+        with p.open(encoding="utf-8") as f:
+            return json.load(f)
 
+    except json.JSONDecodeError:
+        logger.exception("Invalid JSON file: %s", p.name)
+        raise
+
+    except OSError:
+        logger.exception("Unable to read file: %s", p.name)
+        raise
 
 def _write(path, value):
     p = Path(path)
@@ -81,11 +90,20 @@ def _write(path, value):
 
     tmp = p.with_suffix(p.suffix + ".tmp")
 
-    with tmp.open("w", encoding="utf-8") as f:
-        json.dump(value, f, indent=2, ensure_ascii=False)
+    try:
+        with tmp.open("w", encoding="utf-8") as f:
+            json.dump(value, f, indent=2, ensure_ascii=False)
 
-    tmp.replace(p)
+        tmp.replace(p)
+        logger.info("Successfully updated file: %s", p.name)
 
+    except OSError:
+        logger.exception("Unable to write file: %s", p.name)
+
+        if tmp.exists():
+            tmp.unlink(missing_ok=True)
+
+        raise
 
 def _data(path=None):
     p = Path(path) if path else DEFAULT_DATA
@@ -199,6 +217,7 @@ def draft_rent_reminder(rent_id, data_path=None):
     }
 
 
+
 # ---------------------------------------------------------
 # Approved messaging
 # ---------------------------------------------------------
@@ -212,6 +231,7 @@ def send_approved_message(
     """Write to a local demo outbox after approval; no external message is sent."""
 
     if approved is not True:
+        logger.warning("Message rejected: human approval missing")
         return {
             "success": False,
             "sent": False,
@@ -219,6 +239,7 @@ def send_approved_message(
         }
 
     if not isinstance(recipient, str) or not recipient.strip():
+        logger.warning("Message rejected: invalid recipient")
         return {
             "success": False,
             "sent": False,
@@ -226,6 +247,7 @@ def send_approved_message(
         }
 
     if not isinstance(message, str) or not message.strip():
+        logger.warning("Message rejected: empty message")
         return {
             "success": False,
             "sent": False,
@@ -236,6 +258,7 @@ def send_approved_message(
     outbox = _read(path, [])
 
     if not isinstance(outbox, list):
+        logger.error("Message outbox has an invalid structure")
         raise ValueError("Outbox must be a JSON list")
 
     item = {
@@ -250,12 +273,15 @@ def send_approved_message(
     outbox.append(item)
     _write(path, outbox)
 
+    logger.info("Demo message recorded successfully")
+
     return {
         "success": True,
         "sent": True,
         "external_delivery": False,
         "message_record": item,
     }
+
 
 
 # ---------------------------------------------------------
@@ -275,6 +301,7 @@ def record_payment_claim(
         amount = _money(amount_paid_inr, "amount_paid_inr")
 
         if amount <= 0:
+            logger.warning("Payment claim rejected: amount must be positive")
             return {
                 "success": False,
                 "message": "Amount must be greater than zero.",
@@ -283,27 +310,33 @@ def record_payment_claim(
         _valid_date(payment_date, "payment_date")
 
     except ValueError as exc:
+        logger.warning("Payment claim rejected: invalid input")
         return {
             "success": False,
             "message": str(exc),
         }
 
     if not isinstance(payment_method, str) or not payment_method.strip():
+        logger.warning("Payment claim rejected: invalid payment method")
         return {
             "success": False,
             "message": "A valid payment method is required.",
         }
 
     if not isinstance(rent_id, str) or not rent_id.strip():
+        logger.warning("Payment claim rejected: invalid rent ID")
         return {
             "success": False,
             "message": "A valid rent record ID is required.",
         }
 
+    logger.info("Processing payment claim for rent_id=%s", rent_id)
+
     path = Path(data_path) if data_path else DEFAULT_DATA
     data = _data(path)
 
     if not _rent(data, rent_id):
+        logger.warning("Payment claim rejected: rent record not found")
         return {
             "success": False,
             "message": f"Rent record {rent_id} not found",
@@ -321,6 +354,8 @@ def record_payment_claim(
 
     data["payments"].append(payment)
     _write(path, data)
+
+    logger.info("Payment claim recorded successfully: %s", payment["payment_id"])
 
     return {
         "success": True,
@@ -360,6 +395,11 @@ def get_payment_history(rent_id, data_path=None):
 # Local follow-up calendar
 # ---------------------------------------------------------
 
+
+# ---------------------------------------------------------
+# Local follow-up calendar
+# ---------------------------------------------------------
+
 def schedule_rent_followup(
     rent_id,
     follow_up_date,
@@ -372,12 +412,14 @@ def schedule_rent_followup(
     try:
         _valid_date(follow_up_date, "follow_up_date")
     except ValueError as exc:
+        logger.warning("Follow-up rejected: invalid date")
         return {
             "success": False,
             "message": str(exc),
         }
 
     if not isinstance(note, str):
+        logger.warning("Follow-up rejected: note must be text")
         return {
             "success": False,
             "message": "Note must be text.",
@@ -386,6 +428,7 @@ def schedule_rent_followup(
     data = _data(data_path)
 
     if not _rent(data, rent_id):
+        logger.warning("Follow-up rejected: rent record not found")
         return {
             "success": False,
             "message": "Rent record not found",
@@ -395,6 +438,7 @@ def schedule_rent_followup(
     events = _read(path, [])
 
     if not isinstance(events, list):
+        logger.error("Calendar file has an invalid structure")
         raise ValueError("Calendar must be a JSON list")
 
     event = {
@@ -409,6 +453,11 @@ def schedule_rent_followup(
     events.append(event)
     _write(path, events)
 
+    logger.info(
+        "Follow-up scheduled successfully for rent_id=%s",
+        rent_id,
+    )
+
     return {
         "success": True,
         "event": event,
@@ -420,6 +469,7 @@ def list_rent_followups(follow_up_date=None, calendar_path=None):
         try:
             _valid_date(follow_up_date, "follow_up_date")
         except ValueError as exc:
+            logger.warning("Follow-up listing rejected: invalid date")
             return {
                 "success": False,
                 "count": 0,
@@ -431,6 +481,7 @@ def list_rent_followups(follow_up_date=None, calendar_path=None):
     events = _read(path, [])
 
     if not isinstance(events, list):
+        logger.error("Calendar file has an invalid structure")
         raise ValueError("Calendar must be a JSON list")
 
     selected = [
@@ -438,6 +489,8 @@ def list_rent_followups(follow_up_date=None, calendar_path=None):
         if not follow_up_date
         or e.get("follow_up_date") == follow_up_date
     ]
+
+    logger.info("Retrieved %s follow-up events", len(selected))
 
     return {
         "success": True,

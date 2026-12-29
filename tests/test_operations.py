@@ -96,3 +96,114 @@ def test_receipt_created_for_verified_payment(dataset):
     assert result["success"]
     assert result["amount_paid_inr"] == 3000
     assert result["document_type"] == "payment_receipt"
+
+# -----------------------------------------
+# Day 13: Edge-case and reliability tests
+# -----------------------------------------
+
+@pytest.mark.parametrize(
+    "amount",
+    [
+        0,
+        -100,
+        "abc",
+        "NaN",
+        "Infinity",
+        True,
+        None,
+    ],
+)
+def test_payment_claim_rejects_invalid_amounts(dataset, amount):
+    result = record_payment_claim(
+        "RENT00001", amount, "UPI", "2026-12-10", dataset
+    )
+    assert result["success"] is False
+
+
+@pytest.mark.parametrize(
+    "payment_method",
+    ["", "   ", None],
+)
+def test_payment_claim_rejects_empty_payment_methods(dataset, payment_method):
+    result = record_payment_claim(
+        "RENT00001", 1000, payment_method, "2026-12-10", dataset
+    )
+    assert result["success"] is False
+
+
+@pytest.mark.parametrize(
+    "payment_date",
+    [
+        "10-12-2026",
+        "2026/12/10",
+        "invalid-date",
+        "",
+    ],
+)
+def test_payment_claim_rejects_invalid_dates(dataset, payment_date):
+    result = record_payment_claim(
+        "RENT00001", 1000, "UPI", payment_date, dataset
+    )
+    assert result["success"] is False
+
+
+def test_payment_claim_rejects_unknown_rent_id(dataset):
+    result = record_payment_claim(
+        "UNKNOWN_RENT", 1000, "UPI", "2026-12-10", dataset
+    )
+    assert result["success"] is False
+
+
+def test_invalid_payment_does_not_modify_dataset(dataset):
+    before = json.loads(dataset.read_text(encoding="utf-8"))
+
+    record_payment_claim(
+        "RENT00001", -500, "UPI", "2026-12-10", dataset
+    )
+
+    after = json.loads(dataset.read_text(encoding="utf-8"))
+
+    assert before == after
+
+
+def test_missing_dataset_returns_file_error(tmp_path):
+    missing_path = tmp_path / "missing.json"
+
+    with pytest.raises(FileNotFoundError):
+        draft_rent_reminder("RENT00001", missing_path)
+
+
+def test_corrupted_dataset_returns_json_error(tmp_path):
+    corrupted_path = tmp_path / "corrupted.json"
+    corrupted_path.write_text("{invalid json", encoding="utf-8")
+
+    with pytest.raises(json.JSONDecodeError):
+        draft_rent_reminder("RENT00001", corrupted_path)
+
+
+def test_invalid_dataset_structure_returns_error(tmp_path):
+    invalid_path = tmp_path / "invalid.json"
+
+    invalid_path.write_text(
+        json.dumps({"tenants": "invalid-list"}),
+        encoding="utf-8",
+    )
+
+    with pytest.raises(ValueError):
+        draft_rent_reminder("RENT00001", invalid_path)
+
+
+def test_message_rejects_empty_recipient_and_content(tmp_path):
+    path = tmp_path / "outbox.json"
+
+    result = send_approved_message(
+        "", "Rent reminder", approved=True, outbox_path=path
+    )
+    assert result["success"] is False
+
+    result = send_approved_message(
+        "9000000001", "", approved=True, outbox_path=path
+    )
+    assert result["success"] is False
+
+    assert not path.exists()
