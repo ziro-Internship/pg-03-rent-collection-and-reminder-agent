@@ -99,12 +99,41 @@ def retrieve_documents(query: str, top_k: int = 3) -> dict:
                 "content": chunk,
             })
 
+    
+    # Sort all matching chunks by relevance.
     candidates.sort(
         key=lambda item: item["score"],
         reverse=True,
     )
 
-    results = candidates[:max(1, min(top_k, 5))]
+    # Select the best matching chunk from each document first.
+    results = []
+    selected_sources = set()
+
+    for item in candidates:
+        source = item["source"]
+
+        if source not in selected_sources:
+            results.append(item)
+            selected_sources.add(source)
+
+    # Fill remaining slots with additional relevant chunks.
+    limit = max(1, min(top_k, 5))
+
+    selected_ids = {
+        (item["source"], item["chunk"])
+        for item in results
+    }
+
+    for item in candidates:
+        if len(results) >= limit:
+            break
+
+        item_id = (item["source"], item["chunk"])
+
+        if item_id not in selected_ids:
+            results.append(item)
+            selected_ids.add(item_id)
 
     return {
         "success": bool(results),
