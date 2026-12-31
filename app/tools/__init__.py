@@ -1,7 +1,7 @@
-
 """Complete LangChain tool registry for PG-03 Rent Collection Agent."""
 
 from langchain_core.tools import tool
+from app.client_config import get_client_data_path
 from app.tools.knowledge_base import retrieve_documents
 
 # Original demonstration tools (backward compatibility)
@@ -33,7 +33,10 @@ from app.tools.operations import (
 @tool
 def lookup_tenant(query: str) -> dict:
     """Find tenants using tenant ID, name, phone, email, city, or room number."""
-    return _lookup_tenant(query)
+    return _lookup_tenant(
+        query,
+        data_path=get_client_data_path(),
+    )
 
 
 @tool
@@ -47,6 +50,7 @@ def search_rent_records(
         query=query,
         billing_month=billing_month or None,
         payment_status=payment_status or None,
+        data_path=get_client_data_path(),
     )
 
 
@@ -57,7 +61,10 @@ def search_rent_records(
 @tool
 def draft_rent_reminder(rent_id: str) -> dict:
     """Prepare a rent reminder draft. Does not send any message."""
-    return _draft_rent_reminder(rent_id)
+    return _draft_rent_reminder(
+        rent_id,
+        data_path=get_client_data_path(),
+    )
 
 
 # --------------------------------------------------
@@ -91,13 +98,17 @@ def record_payment_claim(
         amount_paid_inr=amount_paid_inr,
         payment_method=payment_method,
         payment_date=payment_date,
+        data_path=get_client_data_path(),
     )
 
 
 @tool
 def get_payment_history(rent_id: str) -> dict:
     """Retrieve payment history for a rent record."""
-    return _get_payment_history(rent_id)
+    return _get_payment_history(
+        rent_id,
+        data_path=get_client_data_path(),
+    )
 
 
 # --------------------------------------------------
@@ -115,6 +126,7 @@ def schedule_rent_followup(
         rent_id=rent_id,
         follow_up_date=follow_up_date,
         note=note,
+        data_path=get_client_data_path(),
     )
 
 
@@ -133,13 +145,20 @@ def list_rent_followups(follow_up_date: str = "") -> dict:
 @tool
 def generate_rent_statement(rent_id: str) -> dict:
     """Generate a demo rent statement using verified payments only."""
-    return _generate_rent_statement(rent_id)
+    return _generate_rent_statement(
+        rent_id,
+        data_path=get_client_data_path(),
+    )
 
 
 @tool
 def generate_payment_receipt(payment_id: str) -> dict:
     """Generate a demo payment receipt only for verified payments."""
-    return _generate_payment_receipt(payment_id)
+    return _generate_payment_receipt(
+        payment_id,
+        data_path=get_client_data_path(),
+    )
+
 
 # --------------------------------------------------
 # 7. KNOWLEDGE BASE RETRIEVAL
@@ -150,8 +169,9 @@ def retrieve_knowledge(query: str) -> dict:
     """Search rent policies, payment policies, and tenant FAQ documents."""
     return retrieve_documents(query)
 
+
 # --------------------------------------------------
-# 7. COMPLETE TOOL REGISTRY
+# 8. COMPLETE TOOL REGISTRY
 # --------------------------------------------------
 
 TOOLS = [
@@ -187,7 +207,7 @@ TOOLS = [
 
 
 # --------------------------------------------------
-# 8. HUMAN APPROVAL REQUIREMENTS
+# 9. HUMAN APPROVAL REQUIREMENTS
 # --------------------------------------------------
 
 NEEDS_APPROVAL = {

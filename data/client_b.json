@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "dataset_name": "Green Valley Hostel Synthetic Dataset",
+    "generated_on": "2026-12-31",
+    "currency": "INR",
+    "synthetic_only": true,
+    "faker_locale": "en_IN"
+  },
+  "properties": [
+    {
+      "property_id": "GV001",
+      "property_name": "Green Valley Hostel",
+      "address": "24 Lake View Road",
+      "area": "Madhapur",
+      "city": "Hyderabad",
+      "room_capacity": 20
+    }
+  ],
+  "tenants": [
+    {
+      "tenant_id": "GV-TEN001",
+      "name": "Arjun Demo",
+      "phone": "+91-9000000001",
+      "email": "arjun.demo@example.test",
+      "city": "Hyderabad",
+      "property_id": "GV001",
+      "room_number": "A-101",
+      "communication_context": "Synthetic tenant profile for Client B."
+    }
+  ],
+  "rent_records": [
+    {
+      "rent_id": "GV-RENT001",
+      "tenant_id": "GV-TEN001",
+      "property_id": "GV001",
+      "billing_month": "2026-12",
+      "monthly_rent_inr": 12000,
+      "due_date": "2026-12-05",
+      "payment_status": "pending",
+      "late_fee_per_day_inr": 150,
+      "grace_days": 3
+    }
+  ],
+  "payments": [
+    {
+      "payment_id": "GV-PAY001",
+      "rent_id": "GV-RENT001",
+      "amount_paid_inr": 0,
+      "payment_date": "2026-12-01",
+      "payment_method": "UPI",
+      "verification_status": "pending",
+      "reference": "SYNTH-GV-001"
+    }
+  ]
+}

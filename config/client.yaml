@@ -1,11 +1,18 @@
-# Day 17: everything that changes from one business to the next lives here, not in code.
-client_name: Demo Client
-business_type: <e.g. college, restaurant, hostel, clinic>
+# Client-specific configuration
+client_name: Demo PG Client
+business_type: hostel
 city: Hyderabad
 language: en
 timezone: Asia/Kolkata
 contact_hours: "09:00-21:00"
 currency: INR
-# Actions that always need a human "yes" first
+
+# Dataset used by this client
+data_file: rent_demo.json
+
+# Actions requiring human approval
 needs_approval:
   - send_message
+  - send_approved_message
+  - record_payment_claim
+  - schedule_rent_followup
